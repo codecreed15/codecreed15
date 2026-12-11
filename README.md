@@ -9,13 +9,11 @@ Hola, soy Brandon Gutiérrez un desarrollado de aplicaciones web y de escritorio
 
 \### ⚔️ ¿Quién soy?
 
-\- 🧠 Freelancer enfocado en soluciones reales
-
-\- 💻 Desarrollo de aplicaciones web y de escritorio (Electron)
+\- 💻 Desarrollo de aplicaciones web y de escritorio
 
 \- 🔧 Automatización con JavaScript, Node.js y APIs
 
-\- ⚙ Servicios backend con PHP y Express
+\- ⚙ Servicios backend con NodeJS y Express
 
 \- 📱 Aprendiendo Flutter para apps móviles
 
@@ -26,13 +24,11 @@ Hola, soy Brandon Gutiérrez un desarrollado de aplicaciones web y de escritorio
 
 Frontend: HTML, CSS, JavaScript, Flutter
 
-Backend: Node.js, Express, PHP, Firebase, MongoDB, MySQL
+Backend: Node.js, Express, PHP, Java, MongoDB, MySQL, SQL Server
 
-Escritorio: Electron
+Otros: Git, GitHub, Clean Architecture, Whisper API, Baileys API
 
-Otros: Git, GitHub, Clean Architecture, Whisper API
-
-* ✉️  You can contact me at [codecreed.dev@gmail.com](mailto:codecreed.dev@gmail.com)
+* ✉️  You can contact me at [codecreed.dev@gmail.com](mailto:codecreed.dev@gmail.com), [ing.brandon18@gmail.com](ing.brandon18@gmail.com)
 * 🧠  I'm learning Flutter
 
 ### Skills
